@@ -30,6 +30,10 @@ Next, we call createUserWithEmailAndPassword() passing in the email and password
 
 ![image](https://user-images.githubusercontent.com/44624552/79521112-5c11bb80-8026-11ea-9aa6-25a26fbfc969.png)
 
+As for the database structure for the signing up for an account, we made it simple with a firstName, lastName, and email all in the Users table.
+
+![image](https://user-images.githubusercontent.com/44624552/79603222-e8b98980-80b9-11ea-90fb-45b388126c8f.png)
+
 
 ### LoginActivity
 Once an account is created, the user is able to login using their email and password. Once successful, the user is logged in and we move to the MainActivity. If there is no account, you can select sign up at the bottom of the screen. This screen was mainly UI. The only logic in this activity is extracting the email and password and using Firebase Authentication's signInWithEmailAndPassword() method.
