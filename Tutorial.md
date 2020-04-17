@@ -16,6 +16,7 @@ To begin, the user needs to install Android Studio. First, create a blank projec
 
 
 ## Step-by-Step Code
+
 ### RegisterActivity
 Initially, two activities were created in addition to MainActivity: LoginActivity and RegisterActivity. In RegisterActivity, there are 5 EditTexts with include firstName, lastName, email, password, and confirmPassword as well as a Button, signUpButton. Once signUpButton is pressed, the values of the EditTexts are extracted and checked for any incorrect or missing values. Once the checks are passed, a ProgressBar loads at the bottom of the screen indicating Firebase create new user has begun. The user id is needed to progress so we must setup FirebaseAuth and FirebaseFirestore as such (in onCreate):
 
@@ -29,6 +30,7 @@ Next, we call createUserWithEmailAndPassword() passing in the email and password
 
 ![image](https://user-images.githubusercontent.com/44624552/79521112-5c11bb80-8026-11ea-9aa6-25a26fbfc969.png)
 
+
 ### LoginActivity
 Once an account is created, the user is able to login using their email and password. Once successful, the user is logged in and we move to the MainActivity. If there is no account, you can select sign up at the bottom of the screen. This screen was mainly UI. The only logic in this activity is extracting the email and password and using Firebase Authentication's signInWithEmailAndPassword() method.
 
@@ -36,10 +38,23 @@ Once an account is created, the user is able to login using their email and pass
 
 ![image](https://user-images.githubusercontent.com/44624552/79521073-47cdbe80-8026-11ea-9952-6317807f8270.png)
 
+
 ### MainActivity
-The MainActivity is almost all UI. There are three buttons on the screen, each going to their respective activities: StoreActivity, ProfileActivity, and InventoryActivity. The only logic on this page is using Firebase to fetch the data in Firestore and display the first name of the user in the title. Fetching the first name from Firestore and displaying it in the title is shown below (in onCreate). In this case, welcomeText is the title text which initially displays "Welcome":
+The MainActivity is almost all UI. There are three buttons on the screen, each going to their respective activities: StoreActivity, ProfileActivity, and InventoryActivity. The only logic on this page is using Firebase to fetch the data in Firestore and display the first name of the user in the title as well as a log out button. Fetching the first name from Firestore and displaying it in the title is shown below (in onCreate). In this case, welcomeText is the title text which initially displays "Welcome":
 
 ![image](https://user-images.githubusercontent.com/44624552/79522702-61710500-802a-11ea-8493-4eb54ed9517a.png)
+
+**MainActivity XML**
+
+![image](https://user-images.githubusercontent.com/44624552/79522987-202d2500-802b-11ea-9e3d-76fa05b87fd3.png)
+
+
+### ProfileActivity
+For the ProfileActivity, a simple UI was implemented. The whole purpose of this page was to display the user information from Firebase. Similar to
+
+**ProfileActivity XML**
+
+![image](https://user-images.githubusercontent.com/44624552/79523118-6e422880-802b-11ea-8207-2024bcddc2d2.png)
 
 
 ## Further Discussion/Conclusions
