@@ -76,5 +76,8 @@ In this activity, all of the items received from the store that was stored in Fi
 
 
 ## Further Discussion/Conclusions
-4. Further Discussion/Conclusions.  Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.   
+To conclude, Google Lootbox is a loot box style simulation application using the Google Play Billing Library with in-app purchases. The purpose is to showcase the concepts learned throughout the semester with Android Studio. It was interesting working with the Google Play Billing Library and their in-app purchase system. One problem we had was that we needed to delete the emulator's cache if purchases were not working. This was the only problem we encountered and we still are not sure how to solve this without deleting the cache. 
+
+The GitHub repository is located at https://github.com/onelak/google-lootbox
+
    
