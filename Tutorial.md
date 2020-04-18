@@ -61,14 +61,30 @@ For the ProfileActivity, a simple UI was implemented. The whole purpose of this 
 ![image](https://user-images.githubusercontent.com/44624552/79523118-6e422880-802b-11ea-8207-2024bcddc2d2.png)
 
 ### StoreActivity
-This is where the Google Play Billing Library There is a significant amount of logic code implemented in StoreActivity. However, most of this is  From the UI side, there is just a single button for the user to press that gives them a random item. Once the button is pressed, a random item is generated and stored in Firebase.
+This is where the Google Play Billing Library There is a significant amount of logic code implemented in StoreActivity. However, most of this is  From the UI side, there is just a single button for the user to press that gives them a random item. Once the button is pressed, a random item is generated and stored in Firebase. In the logic, the user must create an instance of BillingClient calling newBuilder(). Next establish a connection to Google Play with BillingClientStateListener.
+
+![image](https://user-images.githubusercontent.com/44624552/79625503-926b3b80-80f7-11ea-88a0-50b403d6857d.png)
+
+Next we must query for in-app purchases using querySkuDetailsAsync(), launch the billing flow, and enable the purchase of an in-app product:
+
+![image](https://user-images.githubusercontent.com/44624552/79625583-ed049780-80f7-11ea-9230-e1f5d0828ff5.png)
+
+Lastly, store the data in Firebase:
+
+![image](https://user-images.githubusercontent.com/44624552/79625639-453b9980-80f8-11ea-9212-95bf0b6ce719.png)
 
 **StoreActivity XML**
 
 ![image](https://user-images.githubusercontent.com/44624552/79625041-2935f900-80f4-11ea-94af-0efcb0759a98.png)
 
+To learn more, most of the code implemented in this activity was from the official Google Play Billing Library Documentation at https://developer.android.com/google/play/billing/billing_library_overview.
+
 ### InventoryActivity
-In this activity, all of the items received from the store that was stored in Firestore will be displayed in a RecyclerView.
+In this activity, all of the items received from the store that was stored in Firestore will be displayed in a RecyclerView. The items were fetched from the items table and itemsList collection displayed below:
+
+**Items Table**
+
+![image](https://user-images.githubusercontent.com/44624552/79625355-bbd79780-80f6-11ea-8192-05c5d3d91a2b.png)
 
 **InventoryActivity XML**
 
@@ -80,4 +96,4 @@ To conclude, Google Lootbox is a loot box style simulation application using the
 
 The GitHub repository is located at https://github.com/onelak/google-lootbox
 
-   
+
