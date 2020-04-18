@@ -54,15 +54,27 @@ The MainActivity is almost all UI. There are three buttons on the screen, each g
 
 
 ### ProfileActivity
-For the ProfileActivity, a simple UI was implemented. The whole purpose of this page was to display the user information from Firebase. Similar to
+For the ProfileActivity, a simple UI was implemented. The whole purpose of this page was to display the user information from Firebase.
 
 **ProfileActivity XML**
 
 ![image](https://user-images.githubusercontent.com/44624552/79523118-6e422880-802b-11ea-8207-2024bcddc2d2.png)
 
+### StoreActivity
+This is where the Google Play Billing Library There is a significant amount of logic code implemented in StoreActivity. However, most of this is  From the UI side, there is just a single button for the user to press that gives them a random item. Once the button is pressed, a random item is generated and stored in Firebase.
+
+**StoreActivity XML**
+
+![image](https://user-images.githubusercontent.com/44624552/79625041-2935f900-80f4-11ea-94af-0efcb0759a98.png)
+
+### InventoryActivity
+In this activity, all of the items received from the store that was stored in Firestore will be displayed in a RecyclerView.
+
+**InventoryActivity XML**
+
+![image](https://user-images.githubusercontent.com/44624552/79625184-330c2c00-80f5-11ea-9467-b32fe9b5cfee.png)
+
 
 ## Further Discussion/Conclusions
-
-3. Step-by-step coding instructions.  This could be subdivided into multiple sections as you see fit, but basically this will be the “meat” of your tutorial.  It will consist of code snippets, text discussing the code, figures / videos of perhaps concepts that are hard to describe in text / code. 
 4. Further Discussion/Conclusions.  Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.   
    
